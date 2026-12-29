@@ -1,0 +1,898 @@
+{
+ "modules": [
+  {
+   "type": "registry",
+   "name": "isaac-sim",
+   "module_id": "viam-labs:isaac-sim",
+   "version": "0.0.8",
+   "first_run_timeout": "2h0m0s"
+  },
+  {
+   "type": "registry",
+   "name": "YOUR_MODULE",
+   "module_id": "YOUR_NAMESPACE:YOUR_MODULE",
+   "version": "latest"
+  }
+ ],
+ "packages": [
+  {
+   "name": "camshaft-loading-scene",
+   "package": "YOUR_ORG_ID/camshaft-loading-scene",
+   "type": "archive",
+   "version": "YOUR_VERSION"
+  }
+ ],
+ "components": [
+  {
+   "name": "sim-world",
+   "api": "rdk:component:generic",
+   "model": "viam-labs:isaac-sim:world",
+   "attributes": {
+    "headless": true,
+    "livestream": false,
+    "world_state_store": "",
+    "camera_idle_sec": 0.5,
+    "real_time": true,
+    "physics_dt": 0.008333333333333333,
+    "rendering_dt": 0.06666666666666667,
+    "usd_stage": "${packages.archive.camshaft-loading-scene}/stage.usdc",
+    "props": [
+     {
+      "name": "intake_00",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.34049,
+       1.23619,
+       0.72333
+      ],
+      "orientation_wxyz": [
+       -0.002357,
+       0.002079,
+       0.916576,
+       0.399847
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_01",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.35834,
+       1.35043,
+       0.72267
+      ],
+      "orientation_wxyz": [
+       -0.403184,
+       0.914431,
+       0.028802,
+       -0.020708
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_02",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.36521,
+       1.45416,
+       0.72267
+      ],
+      "orientation_wxyz": [
+       0.005128,
+       0.006522,
+       0.914856,
+       -0.403694
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_03",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.35946,
+       1.5716,
+       0.72267
+      ],
+      "orientation_wxyz": [
+       -0.403697,
+       0.914837,
+       -0.009277,
+       -0.00391
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_04",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.36518,
+       1.68033,
+       0.72322
+      ],
+      "orientation_wxyz": [
+       -0.000407,
+       -0.009916,
+       -0.43458,
+       0.900579
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_05",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.37941,
+       1.81346,
+       0.72361
+      ],
+      "orientation_wxyz": [
+       -0.013899,
+       0.006215,
+       -0.380032,
+       0.924848
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_06",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.36873,
+       1.90546,
+       0.72333
+      ],
+      "orientation_wxyz": [
+       -0.007223,
+       -0.009076,
+       0.916527,
+       0.399805
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_07",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.3418,
+       1.28568,
+       0.72688
+      ],
+      "orientation_wxyz": [
+       -0.003667,
+       0.011675,
+       0.667937,
+       0.744117
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_08",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.3491,
+       1.40626,
+       0.72333
+      ],
+      "orientation_wxyz": [
+       0.399849,
+       0.916552,
+       -0.007313,
+       7.3e-05
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_09",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.37311,
+       1.51717,
+       0.72322
+      ],
+      "orientation_wxyz": [
+       0.900583,
+       -0.434551,
+       0.010662,
+       -0.001143
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.34514,
+       1.61833,
+       0.72419
+      ],
+      "orientation_wxyz": [
+       0.892581,
+       0.450855,
+       -0.004647,
+       0.002798
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.37079,
+       1.72288,
+       0.72333
+      ],
+      "orientation_wxyz": [
+       -0.002616,
+       0.001488,
+       0.91656,
+       0.399886
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.37553,
+       1.86555,
+       0.72322
+      ],
+      "orientation_wxyz": [
+       0.900497,
+       -0.434606,
+       0.003065,
+       0.014591
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_13",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.37799,
+       1.95788,
+       0.72333
+      ],
+      "orientation_wxyz": [
+       0.399857,
+       0.916566,
+       0.002022,
+       0.004146
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_14",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.36811,
+       1.3151,
+       0.75695
+      ],
+      "orientation_wxyz": [
+       -0.044396,
+       0.998881,
+       0.004644,
+       -0.015655
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_15",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.35817,
+       1.40972,
+       0.76486
+      ],
+      "orientation_wxyz": [
+       -0.013894,
+       -0.003904,
+       0.385246,
+       0.922701
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_16",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.38019,
+       1.59095,
+       0.76228
+      ],
+      "orientation_wxyz": [
+       0.980783,
+       -0.194628,
+       0.011485,
+       0.007251
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_17",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.34858,
+       1.6474,
+       0.75839
+      ],
+      "orientation_wxyz": [
+       0.564815,
+       0.824678,
+       -0.028773,
+       -0.007936
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_18",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.34655,
+       1.76765,
+       0.72313
+      ],
+      "orientation_wxyz": [
+       -0.007008,
+       -0.000229,
+       0.389954,
+       0.920808
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_19",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.33891,
+       1.87672,
+       0.76329
+      ],
+      "orientation_wxyz": [
+       -0.013649,
+       0.00248,
+       0.900364,
+       -0.434916
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_00",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.35735,
+       1.24797,
+       0.72394
+      ],
+      "orientation_wxyz": [
+       -0.377798,
+       0.925788,
+       -0.011844,
+       -0.006747
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_01",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37356,
+       1.34517,
+       0.72367
+      ],
+      "orientation_wxyz": [
+       -0.450518,
+       0.8927,
+       -0.002378,
+       -0.010676
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_02",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.34439,
+       1.46517,
+       0.72359
+      ],
+      "orientation_wxyz": [
+       0.887678,
+       -0.459879,
+       0.018902,
+       -0.013504
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_03",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36069,
+       1.58169,
+       0.72359
+      ],
+      "orientation_wxyz": [
+       0.009617,
+       0.004397,
+       0.887841,
+       -0.460028
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_04",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.34424,
+       1.7038,
+       0.72483
+      ],
+      "orientation_wxyz": [
+       0.335959,
+       0.941831,
+       -0.001729,
+       -0.00912
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_05",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36951,
+       1.80707,
+       0.72483
+      ],
+      "orientation_wxyz": [
+       0.004714,
+       -0.010623,
+       0.941778,
+       0.336033
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_06",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.34078,
+       1.90564,
+       0.72364
+      ],
+      "orientation_wxyz": [
+       0.89073,
+       -0.45427,
+       0.004326,
+       0.014828
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_07",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37423,
+       1.29656,
+       0.72483
+      ],
+      "orientation_wxyz": [
+       0.006602,
+       -0.005326,
+       0.941808,
+       0.336043
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_08",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37124,
+       1.39538,
+       0.72539
+      ],
+      "orientation_wxyz": [
+       -0.007143,
+       -0.010122,
+       0.362801,
+       0.931784
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_09",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37837,
+       1.51401,
+       0.72534
+      ],
+      "orientation_wxyz": [
+       -0.58598,
+       0.808817,
+       -0.046845,
+       0.015781
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37659,
+       1.63297,
+       0.72361
+      ],
+      "orientation_wxyz": [
+       -0.461673,
+       0.886922,
+       -0.014397,
+       -0.004513
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.3704,
+       1.74735,
+       0.72392
+      ],
+      "orientation_wxyz": [
+       0.008415,
+       0.007895,
+       0.931087,
+       -0.364615
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.35625,
+       1.85333,
+       0.72829
+      ],
+      "orientation_wxyz": [
+       -0.030089,
+       0.005247,
+       -0.168473,
+       0.985233
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_13",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37823,
+       1.97288,
+       0.72692
+      ],
+      "orientation_wxyz": [
+       0.00195,
+       -0.001516,
+       0.269353,
+       0.963038
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_14",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36648,
+       1.32145,
+       0.76302
+      ],
+      "orientation_wxyz": [
+       -0.040484,
+       -0.006122,
+       -0.084768,
+       0.995559
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_15",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.3416,
+       1.42892,
+       0.75847
+      ],
+      "orientation_wxyz": [
+       -0.019732,
+       -0.036696,
+       0.157319,
+       0.986669
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_16",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36324,
+       1.55427,
+       0.75113
+      ],
+      "orientation_wxyz": [
+       0.975827,
+       -0.202642,
+       0.06437,
+       -0.050547
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_17",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.37298,
+       1.67452,
+       0.76049
+      ],
+      "orientation_wxyz": [
+       0.998589,
+       0.043729,
+       0.029509,
+       0.006121
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_18",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36775,
+       1.77698,
+       0.7664
+      ],
+      "orientation_wxyz": [
+       0.014564,
+       -0.008571,
+       0.924436,
+       0.380963
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_19",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       0.36639,
+       1.88168,
+       0.76753
+      ],
+      "orientation_wxyz": [
+       0.017966,
+       0.999033,
+       0.039218,
+       -0.008481
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_20",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.525,
+       0.0,
+       0.8998
+      ],
+      "orientation_wxyz": [
+       0.7071068,
+       0.0,
+       0.0,
+       -0.7071068
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_20",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       -0.455,
+       0.0,
+       0.8998
+      ],
+      "orientation_wxyz": [
+       0.5609855,
+       0.4304593,
+       -0.4304593,
+       -0.5609855
+      ],
+      "world_state": false
+     },
+     {
+      "name": "intake_21",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/intake.usdc",
+      "position": [
+       -0.385,
+       0.0,
+       0.8998
+      ],
+      "orientation_wxyz": [
+       0.1830127,
+       0.6830127,
+       -0.6830127,
+       -0.1830127
+      ],
+      "world_state": false
+     },
+     {
+      "name": "exhaust_21",
+      "type": "usd",
+      "usd_path": "${packages.archive.camshaft-loading-scene}/exhaust.usdc",
+      "position": [
+       -0.315,
+       0.0,
+       0.8998
+      ],
+      "orientation_wxyz": [
+       0.2705981,
+       -0.6532815,
+       0.6532815,
+       -0.2705981
+      ],
+      "world_state": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "view-cell",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1750.0,
+     "y": -1150.0,
+     "z": 2950.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.12,
+     0.95,
+     0.75
+    ],
+    "fov_deg": 66,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-trough",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 0.0,
+     "y": -950.0,
+     "z": 1850.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.0,
+     0.02,
+     0.88
+    ],
+    "fov_deg": 66,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-bins",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 0.0,
+     "y": 550.0,
+     "z": 2050.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.0,
+     1.62,
+     0.75
+    ],
+    "fov_deg": 62,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-tray",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1200.0,
+     "y": 450.0,
+     "z": 1950.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     1.2,
+     1.62,
+     0.72
+    ],
+    "fov_deg": 55,
+    "width": 1280,
+    "height": 720
+   }
+  }
+ ],
+ "services": [
+  {
+   "name": "loading",
+   "api": "rdk:service:generic",
+   "model": "YOUR_NAMESPACE:YOUR_MODULE:loading",
+   "attributes": {
+    "world": "sim-world"
+   }
+  }
+ ]
+}
